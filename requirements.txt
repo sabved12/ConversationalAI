@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+transformers
+datasets
+scikit-learn
+sentence-transformers
+torch
